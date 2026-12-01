@@ -74,13 +74,13 @@ if (!hours) {
    put it up. Absent and null are different answers and are treated as
    different answers. */
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const NOTICE = /(<\/header>\n)(\n?<div class="notice">[\s\S]*?\n<\/div>\n)?/;
+const NOTICE = /(<\/header>\n)(\n?<div class="notice"[^>]*>[\s\S]*?\n<\/div>\n)?/;
 
 if ("banner" in h) {
   if (!NOTICE.test(html))
     throw new Error("could not find where the notice banner goes, just after </header>");
   const bar = h.banner
-    ? `\n<div class="notice">\n  <div class="wrap">\n` +
+    ? `\n<div class="notice" role="region" aria-label="Notice">\n  <div class="wrap">\n` +
       `    <span class="notice-tag">Notice</span>\n` +
       `    <span class="notice-msg">${esc(h.banner)}</span>\n` +
       `  </div>\n</div>\n`
