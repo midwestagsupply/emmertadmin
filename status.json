@@ -1,6 +1,6 @@
 {
  "schema": "emmert-admin-status/1",
- "generated": "2026-12-21T21:42:00.092Z",
+ "generated": "2026-12-22T19:56:11.070Z",
  "ok": true,
  "blocking": 0,
  "findings": [],
@@ -11,11 +11,11 @@
    "reached": true,
    "httpStatus": 200,
    "stampField": "observed",
-   "observedAt": "2026-12-21T21:40:31.536Z",
+   "observedAt": "2026-12-22T19:45:49.762Z",
    "rows": 1,
    "showsPrice": true,
    "callForPrice": true,
-   "ageMinutes": 1,
+   "ageMinutes": 10,
    "maxAgeH": 14,
    "hasWeekdayHours": true,
    "spread": 0,
@@ -27,17 +27,17 @@
    "reached": true,
    "httpStatus": 200,
    "stampField": "observed",
-   "observedAt": "2026-12-21T21:40:31.536Z",
+   "observedAt": "2026-12-22T19:50:20.508Z",
    "rows": 1,
    "showsPrice": true,
    "callForPrice": true,
-   "ageMinutes": 1,
+   "ageMinutes": 6,
    "maxAgeH": 14,
    "hasWeekdayHours": true,
    "spread": 0.1,
    "manualPrice": null
   }
  ],
- "run": "https://github.com/midwestagsupply/emmertadmin/actions/runs/50905881748",
+ "run": "https://github.com/midwestagsupply/emmertadmin/actions/runs/51155017861",
  "note": "Written by tools/watch-live.mjs on every run of watch-live.yml, whether it passed or failed. `generated` moves every run on purpose: a stamp that only advances when something is wrong cannot tell a quiet week from a watchdog that has stopped."
 }
