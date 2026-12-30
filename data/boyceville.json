@@ -17,8 +17,8 @@
     "url": "https://bigriverbids.com/cashbidssingle-2121",
     "note": "Their posted cash board, read by arrangement. Cash and basis are their own commercial numbers. The futures quote is carried only so a consumer can re-check cash minus basis; it is not redistributed as a price feed."
   },
-  "checkedAt": "2026-12-30T03:40:22.920Z",
-  "pricedAt": "2026-12-30T03:40:22.920Z",
+  "checkedAt": "2026-12-30T03:50:22.356Z",
+  "pricedAt": "2026-12-30T03:50:22.356Z",
   "status": "ok",
   "count": 8,
   "otherLocationsOnPage": [],
@@ -68,20 +68,20 @@
       "commodity": "Corn",
       "delivery": "April",
       "futuresMonth": "May 27",
-      "cash": 4.0125,
+      "cash": 4.01,
       "basisDollars": -0.54,
       "basisCents": -54,
-      "futuresPriceCents": 455.25
+      "futuresPriceCents": 455
     },
     {
       "seq": 5,
       "commodity": "Corn",
       "delivery": "May",
       "futuresMonth": "May 27",
-      "cash": 4.0325,
+      "cash": 4.03,
       "basisDollars": -0.52,
       "basisCents": -52,
-      "futuresPriceCents": 455.25
+      "futuresPriceCents": 455
     },
     {
       "seq": 6,
