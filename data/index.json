@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T00:40:14.417Z",
+ "generated": "2027-01-01T00:50:16.662Z",
  "note": "One source. This file is rewritten on EVERY pass, pass or fail, which is why the sites measure the feed's age against it rather than against data/boyceville.json -- that one is only rewritten when the price moves.",
  "counts": {
   "total": 1,
@@ -14,10 +14,10 @@
    "operator": "Big River Resources",
    "location": "Boyceville",
    "usState": "WI",
-   "checkedAt": "2027-01-01T00:40:14.417Z",
-   "attemptedAt": "2027-01-01T00:40:14.417Z",
-   "pricedAt": "2026-12-31T19:30:23.044Z",
-   "rows": 8,
+   "checkedAt": "2027-01-01T00:50:16.662Z",
+   "attemptedAt": "2027-01-01T00:50:16.662Z",
+   "pricedAt": "2027-01-01T00:50:16.662Z",
+   "rows": 7,
    "health": "live",
    "status": "ok",
    "fails": 0,
