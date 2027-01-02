@@ -1,28 +1,18 @@
 {
  "schema": "emmert-admin-status/1",
- "generated": "2027-01-01T20:53:42.497Z",
- "ok": false,
- "blocking": 2,
+ "generated": "2027-01-02T02:00:00.262Z",
+ "ok": true,
+ "blocking": 0,
  "findings": [
   {
    "site": "badger",
    "severity": "low",
-   "what": "the reading is 20.1h old and the site has correctly fallen back to \"Call for today's price\". Nothing is wrong on the page; the READER has stopped."
-  },
-  {
-   "site": "badger",
-   "severity": "high",
-   "what": "it is market hours and this site's newest reading is 1203 minutes old (expected under 35). The scheduled run has probably stopped."
+   "what": "the reading is 25.2h old and the site has correctly fallen back to \"Call for today's price\". Nothing is wrong on the page; the READER has stopped."
   },
   {
    "site": "midwest",
    "severity": "low",
-   "what": "the reading is 20.1h old and the site has correctly fallen back to \"Call for today's price\". Nothing is wrong on the page; the READER has stopped."
-  },
-  {
-   "site": "midwest",
-   "severity": "high",
-   "what": "it is market hours and this site's newest reading is 1203 minutes old (expected under 35). The scheduled run has probably stopped."
+   "what": "the reading is 25.2h old and the site has correctly fallen back to \"Call for today's price\". Nothing is wrong on the page; the READER has stopped."
   }
  ],
  "sites": [
@@ -36,7 +26,7 @@
    "rows": 0,
    "showsPrice": false,
    "callForPrice": true,
-   "ageMinutes": 1203,
+   "ageMinutes": 1509,
    "maxAgeH": 14,
    "hasWeekdayHours": true,
    "spread": 0,
@@ -52,13 +42,13 @@
    "rows": 0,
    "showsPrice": false,
    "callForPrice": true,
-   "ageMinutes": 1203,
+   "ageMinutes": 1509,
    "maxAgeH": 14,
    "hasWeekdayHours": true,
    "spread": 0.1,
    "manualPrice": null
   }
  ],
- "run": "https://github.com/midwestagsupply/emmertadmin/actions/runs/53198147619",
+ "run": "https://github.com/midwestagsupply/emmertadmin/actions/runs/53232845962",
  "note": "Written by tools/watch-live.mjs on every run of watch-live.yml, whether it passed or failed. `generated` moves every run on purpose: a stamp that only advances when something is wrong cannot tell a quiet week from a watchdog that has stopped."
 }
